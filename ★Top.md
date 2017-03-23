@@ -1,5 +1,3 @@
-# Welcome to the MyWiki wiki!
-
 ## Reminder
 + [[keep in mind|keep in mind]]
 
