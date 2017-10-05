@@ -11,3 +11,4 @@
 * 【su -】rootでログイン　 ※初回のみ【sudo passwd root】でrootアカウントのパスワードを設定
 * [ここ](http://blog.redmine.jp/articles/3_4/install/centos/)を参考にコマンドを実行していく
     * 【bundle install】においてMySql2のビルドでエラーが発生→【yum install mysql-devel】で解決
+    * 【passenger-install-apache2-module --auto --languages ruby】でメモリリーク→一時的にスケールアップ
