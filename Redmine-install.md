@@ -1,0 +1,13 @@
+## Redmineの環境構築
+
+### サーバーとOS
+* クラウド（Google Cloud Platform）上に仮想マシンを構築（f-microインスタンスで無料）
+* OSイメージはCent OS7
+
+[（参考）](https://blog.apar.jp/web/6966/)
+
+## インストール手順
+1. SSHで仮想マシンにアクセス[（参考）](https://cloud.google.com/compute/docs/instances/connecting-to-instance?hl=ja)
+2. 【su -】rootでログイン　 ※初回のみ、【sudo passwd root】rootアカウントのパスワードを設定
+
+3. [ここ](http://blog.redmine.jp/articles/3_4/install/centos/)を参考にコマンドを実行していく
