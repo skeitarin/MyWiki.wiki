@@ -2,6 +2,7 @@
 
 ### サーバーとOS
 * クラウド（Google Cloud Platform）上に仮想マシンを構築（f-microインスタンスで無料）
+    * メモリ：0.6GB、HDD：30GB
 * OSイメージはCent OS7
 
 [（参考）](https://blog.apar.jp/web/6966/)
