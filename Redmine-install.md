@@ -13,3 +13,7 @@
 * [ここ](http://blog.redmine.jp/articles/3_4/install/centos/)を参考にコマンドを実行していく
     * 【bundle install】においてMySql2のビルドでエラーが発生→【yum install mysql-devel】で解決
     * 【passenger-install-apache2-module --auto --languages ruby】でメモリリーク→一時的にスケールアップ
+
+## Slackへの通知設定
+* [WebhookのURL取得](https://qiita.com/vmmhypervisor/items/18c99624a84df8b31008)
+* [Redmine/Slack設定](https://qiita.com/yuji0602/items/9ee2fe6620da5f36efc9)
