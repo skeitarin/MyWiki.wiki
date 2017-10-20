@@ -17,3 +17,6 @@
 ## Slackへの通知設定
 * [WebhookのURL取得](https://qiita.com/vmmhypervisor/items/18c99624a84df8b31008)
 * [Redmine/Slack設定](https://qiita.com/yuji0602/items/9ee2fe6620da5f36efc9)
+
+## 複数プロジェクト（ワークスペース）対応
+* [カスタムフィールドに「Slack URL」を追加し、WebhookURLを登録する](https://github.com/sciyoshi/redmine-slack/commit/79f917f742fcf2564df1a16c8e117efb7685669c)
