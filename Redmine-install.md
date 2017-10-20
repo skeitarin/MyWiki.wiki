@@ -20,3 +20,4 @@
 
 ## 複数プロジェクト（ワークスペース）対応
 * [カスタムフィールドに「Slack URL」を追加し、WebhookURLを登録する](https://github.com/sciyoshi/redmine-slack/commit/79f917f742fcf2564df1a16c8e117efb7685669c)
+    * プロジェクト毎に設定→Slack URLで適切なWebhookを選択する
